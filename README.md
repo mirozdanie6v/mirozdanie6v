@@ -18,19 +18,19 @@ Install our toolkit and work on projects in Dot much like you do in Codex and ad
 
 No separate VIIVERSION subscription. Uses your own authorized tools and their available usage.
 
-### 2. AI Control Center for Windows Servers & UserGate
+### 2. Server Monitoring & IT Request Automation — Windows Server & UserGate
 
-A central system that lets an operator inspect Windows servers and network-security equipment from an AI chat. It dispatches authorized tasks to enrolled machines, tracks their execution and returns structured diagnostic results. **10/10** operations passed on a live client server.
+A system for monitoring IT infrastructure and accelerating the handling of technical requests. It routes authorized tasks to the appropriate Windows server or UserGate equipment, executes diagnostics, tracks progress and returns structured findings to support request resolution. **10/10** diagnostic operations passed on a live client server.
 
 **[See the architecture and verified client case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md)** · Live read-only diagnostics verified; administrative features are in controlled testing.
 
 ## Industry Solutions & Developed Modules
 
-| Solution | Implemented modules | Explore |
+| Solution | Implemented modules and business purpose | Explore |
 | --- | --- | --- |
-| **MAX TOUR** — tour operator system | AI-consultant demo for trip requirements and indicative quotes; tour booking, pricing, manager/admin/owner workflows, shared demo database. | [Try demo](https://max-tour.viiversion.com/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md) |
-| **AutoWorld Georgia** — automotive sales | Commercial customer application; automated Telegram-channel catalogue import and scheduled updates, normalized vehicles, customer enquiries, bot integration. | [Open product](https://awgcars.ru/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md) |
-| **UNIQ Smart Rent** — vehicle rental operations | Multilingual fleet catalogue, date and tariff calculation, booking requests, role-specific staff views and rental lifecycle. | [Try demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/uniq-smart-rent.md) |
+| **MAX TOUR** — tour operator system | **AI consultant:** gathers customer requirements, prepares indicative quotes and briefs the sales manager. **Booking and pricing:** organizes orders, departures and staff workflows in one shared demo database. | [Try demo](https://max-tour.viiversion.com/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md) |
+| **AutoWorld Georgia** — automotive sales | **Catalogue synchronization:** automatically imports and updates vehicle listings, prices and media from Telegram, reducing manual catalogue maintenance. **Customer enquiries:** helps buyers find vehicles and contact sales. | [Open product](https://awgcars.ru/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md) |
+| **UNIQ Smart Rent** — vehicle rental operations | **Rental pricing:** calculates tariffs for selected vehicles and dates. **Rental operations:** organizes requests, handover and return through role-specific staff workflows. | [Try demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/uniq-smart-rent.md) |
 
 Additional customer-service prototypes for hospitality, healthcare, travel and other sectors: [case library](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md). The individual cases identify working modules, simulated workflows and production integration requirements.
 
