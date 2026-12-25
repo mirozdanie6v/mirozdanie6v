@@ -12,7 +12,9 @@ We are Dmitrii Vladimirov and Olga Nogtich, two engineers building specialized s
 
 Install our toolkit and work on projects in Dot much like you do in Codex and advanced ChatGPT modes: write code, build websites, edit GitHub repositories, run tests and continue from verified changes. Dot retains its existing browser, image creation and other available tools, so you can also automate everyday tasks in the same chat. When Codex usage is interrupted, Dot can resume the project from the last verified checkpoint without starting over.
 
-**[Try the free demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing)** · [Watch the 15-second proof](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif) · [Full toolkit — $10 once](https://viiversion.com/en/dot-development-system/)
+**20 full licenses free for developers.** We are offering the first 20 eligible developers the full Dot Development System v1.1.2 with installation instructions, at no cost. [Request a free license](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1) · **[Buy the full toolkit — $10 one-time](https://viiversion.com/en/dot-development-system/)**
+
+[Try the free recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing) · [Watch the 15-second proof](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif)
 
 No separate VIIVERSION subscription. Uses your own authorized tools and their available usage.
 
