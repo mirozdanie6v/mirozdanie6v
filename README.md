@@ -6,7 +6,7 @@ We are Dmitrii Vladimirov and Olga Nogtich, two engineers building specialized s
 
 [Website](https://viiversion.com/) · [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) · [Contact](mailto:info@viiversion.com)
 
-## Featured products
+## Flagship Engineering Products
 
 ### 1. Dot Development System — Upgrade Dot into a Development & Automation Workspace
 
@@ -31,18 +31,39 @@ A system for monitoring IT infrastructure and accelerating the handling of techn
 | **MAX TOUR** — tour operator system | **AI consultant:** gathers customer requirements, prepares indicative quotes and briefs the sales manager. **Booking and pricing:** organizes orders, departures and staff workflows in one shared demo database. | [Try demo](https://max-tour.viiversion.com/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md) |
 | **AutoWorld Georgia** — automotive sales | **Catalogue synchronization:** automatically imports and updates vehicle listings, prices and media from Telegram, reducing manual catalogue maintenance. **Customer enquiries:** helps buyers find vehicles and contact sales. | [Open product](https://awgcars.ru/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md) |
 | **UNIQ Smart Rent** — vehicle rental operations | **Rental pricing:** calculates tariffs for selected vehicles and dates. **Rental operations:** organizes requests, handover and return through role-specific staff workflows. | [Try demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/uniq-smart-rent.md) |
+| **Arima Hotel** — hotel operations demo | **Room availability and reservations:** helps guests select dates; the management dashboard demonstrates room and booking oversight. | [Try demo](https://viiversion-arima-v2.viiversion.workers.dev/) |
+| **Clinic Application Framework** — healthcare software foundation | **Configuration and data adapters:** generate client-specific application data for clinic services and appointment journeys. | [Source](https://github.com/mirozdanie6v/clinic_template) · [AVE Dental: separate interface prototype](https://ave-dental-miniapp.vercel.app/) |
 
 Additional customer-service prototypes for hospitality, healthcare, travel and other sectors: [case library](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md). The individual cases identify working modules, simulated workflows and production integration requirements.
 
 ## Integrations
 
-- **Bókun — booking system integration:** synchronizes tour catalogues and availability; connects booking operations to external applications. A controlled unpaid booking was independently read back through the provider API; **17 tests passed**. [Integration case](https://github.com/mirozdanie6v/viiversion#integrations).
-- **UserGate — network-security integration:** reads firewall and network configuration through an authorized Windows agent. [Engineering case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md).
-- **Enterprise data:** CRM/API integration, SQL and Oracle databases, ETL, telecom BSS and Revenue Assurance are our engineering disciplines.
+- **Bókun — tour operator and activity booking platform:** our connector synchronizes tour products, schedules and availability and links booking operations to external applications. A controlled unpaid reservation was confirmed and read back via the provider API; **17 tests passed**. [Integration case](https://github.com/mirozdanie6v/viiversion#integrations).
+- **UserGate — network security and firewall management:** authorized Windows agent reads device status, interfaces and policy configuration. [Verified case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md).
+- **Telegram — catalogue and sales workflows:** scheduled extraction and normalization of vehicle listings, prices and photos with catalogue updates. [AutoWorld case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md).
+- **WhatsApp Business API — business communications:** implemented message/status ingestion, signature validation and authorized replies; production onboarding requires Meta configuration. [Integration service](https://github.com/mirozdanie6v/viiversion/tree/main/integration-service).
+- **GitHub + Dot — development workflow integration:** project checkpoints, persistent task state, GitHub changes, tests and verified continuation. [Public demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge).
 
-## Tools we build for our own work
+## Commercial Products — Available for Licensing
 
-**[Proposal Studio](https://viiversion.com/proposal-studio/)** — research, solution design, commercial proposals and document automation. **[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** — automatic recording and editing of real product workflows.
+| Product | Purpose | Listing |
+| --- | --- | --- |
+| **Dot Development System** | AI-assisted development workflow and recovery toolkit | [$10 — product](https://viiversion.com/en/dot-development-system/) |
+| **Proposal Studio** | Automates research, solution design and preparation of commercial proposals with seven coordinated AI skills | [$149 — SideProjectors](https://www.sideprojectors.com/project/125950/viiversion-proposal-studio-ai-automation-kit) · [Product details](https://viiversion.com/en/proposal-studio/) |
+| **MAX TOUR** | Customizable tour booking and operational software | [$149 — SideProjectors](https://www.sideprojectors.com/project/124250/travel-booking-tour-management-source-code) |
+| **UNIQ Smart Rent** | Customizable vehicle booking and fleet management software | [$149 — SideProjectors](https://www.sideprojectors.com/project/124297/vehicle-rental-fleet-management-source-code) |
+
+Licensing terms apply. The MAX TOUR and UNIQ listings are source-code offers for working MVPs, with final package verification and production configuration before delivery.
+
+## Public Engineering Tools
+
+**[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) — automated product video presentations.** Creates recorded walkthroughs of real web applications from structured scenarios, automated browser interaction, camera emphasis and video rendering. [View examples](https://github.com/mirozdanie6v/viiversion/tree/main/docs/assets/demos).
+
+**[Clinic Application Framework](https://github.com/mirozdanie6v/clinic_template)** — configuration-driven framework and data adapters for building client-specific clinic applications.
+
+## Built for Our Own Workflows
+
+We use specialized AI tools for our own engineering, sales and media work. Proposal Studio and Demo Studio are examples of tools that grew from our internal workflows into reusable products.
 
 | Internal tool | Practical purpose |
 | --- | --- |
@@ -62,6 +83,12 @@ We can build similar specialized assistants for your workflows, documents, data 
 - **AI video editing:** semantic footage analysis and structured editing workflows.
 
 [Development cases and current status](https://github.com/mirozdanie6v/viiversion#in-development--rd)
+
+## Custom Engineering & Integrations
+
+We develop custom software for operational requirements: infrastructure monitoring and IT request workflows, specialized business systems, AI assistants for documents and customer service, and integrations with CRM, ERP, booking platforms and external APIs. Our reusable modules can be adapted to a client's processes and data.
+
+[Discuss your project](mailto:info@viiversion.com) · [View engineering portfolio](https://github.com/mirozdanie6v/viiversion)
 
 ## Engineering evidence
 
