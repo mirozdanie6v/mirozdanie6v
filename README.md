@@ -1,73 +1,56 @@
-[![VIIVERSION — Engineering and product development](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/github-banner.svg)](https://viiversion.com/)
+# VIIVERSION — Systems Engineering
 
-# VIIVERSION · Engineering & product development
+**Infrastructure automation · AI engineering · Enterprise integrations**
 
-We are **Dmitrii Vladimirov and Olga Nogtich**, founders of VIIVERSION. We engineer specialized software, backend systems, AI agents and enterprise integrations: connecting business data and services, automating operational workflows, and building reliable client applications.
+We are Dmitrii Vladimirov and Olga Nogtich, two engineers building specialized software for real operational problems: monitoring servers, routing tasks to remote machines, connecting business systems, and automating work with AI.
 
-[**Company website**](https://viiversion.com/) · [**Русская версия**](https://ru.viiversion.com/) · [**Discuss a project**](mailto:info@viiversion.com)
+[Website](https://viiversion.com/) · [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) · [Contact](mailto:info@viiversion.com)
 
-## Selected engineering work
+## Working systems & products
 
-- **[Remote MCP Agent](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md)** — Authenticated Windows infrastructure diagnostics and device-scoped task queue. Ten diagnostic operations passed in live client acceptance, including UserGate read-only checks; administrative acceptance remains in controlled testing.
-- **[AutoWorld Georgia](https://github.com/mirozdanie6v/autoworld)** — Commercial automotive sales system with Telegram application, Node.js backend and cloud persistence. Public source, architecture and recorded customer journey.
-- **[Bókun Connector](https://github.com/mirozdanie6v/viiversion#integrations)** — Tour catalogue, availability and checkout integration. A controlled unpaid booking was confirmed and independently read back through the provider API; 17 tests passed. Public production checkout is not certified.
-- **[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** — Repeatable browser automation, product walkthrough capture and video rendering with Playwright and FFmpeg. Public source and real recorded outputs.
-- **[Dot Development System](https://viiversion.com/en/dot-development-system/)** — Git-backed project checkpoints, task queue and development verification toolkit. [Try the free MIT recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge). Commercial source remains private; AI usage limits still apply.
+| System | What it does | Evidence |
+| --- | --- | --- |
+| **Infrastructure monitoring & automated task dispatch** | Centralizes diagnostics for Windows servers and network security systems. Routes authorized tasks to enrolled machines and returns structured results. | **10/10** diagnostics passed on a live client server. [Architecture & case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md) |
+| **Dot Development System** | Preserves project state, task progress and verification when AI development sessions are interrupted. | [Free recovery demo & code](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge) · [Full product](https://viiversion.com/en/dot-development-system/) |
+| **Proposal Studio** | Automates business research, technical solution design, pricing analysis and preparation of commercial proposals. | [Product & workflow](https://viiversion.com/proposal-studio/) |
+| **Demo Studio** | Records real software workflows automatically and turns them into edited product demonstrations. | [Source code](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Recordings](https://github.com/mirozdanie6v/viiversion/tree/main/docs/assets/demos) |
 
-**[Working products](https://github.com/mirozdanie6v/viiversion#working-products--engineering-tools) · [Integrations](https://github.com/mirozdanie6v/viiversion#integrations) · [In development / R&D](https://github.com/mirozdanie6v/viiversion#in-development--rd) · [Internal engineering tools](https://github.com/mirozdanie6v/viiversion#internal-engineering-tools)**
+## Integrations
 
-We build internal AI assistants and engineering tools for our own work. We can develop a similar tool for your workflows, data and tasks. **[Tell us what you want to automate](mailto:info@viiversion.com).**
+- **Bókun — booking system integration:** synchronizes tour catalogues and availability; connects booking operations to external applications. A controlled unpaid booking was independently read back through the provider API; **17 tests passed**. [Integration case](https://github.com/mirozdanie6v/viiversion#integrations).
+- **UserGate — network-security integration:** reads firewall and network configuration through an authorized Windows agent. [Engineering case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md).
+- **Enterprise data:** CRM/API integration, SQL and Oracle databases, ETL, telecom BSS and Revenue Assurance are our engineering disciplines.
 
-<!-- case-library-navigation:start -->
-## Explore the case library
+## Tools we build for our own work
 
-**[All product and engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)** · [Verification and known issues](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/verification-2026-11-30.md)
+| Internal tool | Practical purpose |
+| --- | --- |
+| **AI editor** | Reviews multilingual business texts, proposals and interface copy. |
+| **AI marketing analyst** | Researches markets, evaluates offers and helps run campaigns. |
+| **AI web engineering assistant** | Coordinates interface design, implementation and quality checks. |
+| **Automated video demonstrations** | Captures real browser interaction and produces product walkthroughs. |
 
-- **Commerce & rental:** [AutoWorld](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md) · [UNIQ Smart Rent](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/uniq-smart-rent.md).
-- **Travel & activities:** [MAX TOUR Mini App](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md) · [Love Travel](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lovetravel.md) · [Russian Information Center](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/rusinfocenter.md) · [TRUE SURF](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/true-surf.md) · [MAX TOUR website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour-website.md).
-- **Hospitality:** [LUME](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/lume.md) · [The Cloud](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/the-cloud.md).
-- **Health & beauty:** [AVE Dental](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ave-dental.md) · [PET NIKA](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/pet-nika.md) · [G-Beauty](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/g-beauty.md).
-- **Infrastructure & integrations:** [Remote MCP Agent](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md) · [Bókun Connector](https://github.com/mirozdanie6v/viiversion#integrations).
-- **Engineering products:** [Proposal Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/proposal-studio.md) · [Demo Studio](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/demo-studio.md) · [Mini App Factory](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md) · [AI Engineer](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ai-engineer.md) · [Event Video Human Editor](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/event-video-human-editor.md) · [Clinic Framework](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/clinic-framework.md) · [VIIVERSION website](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/viiversion-website.md).
+We can build similar specialized assistants for your workflows, documents, data and software. [Internal engineering tools and prototypes](https://github.com/mirozdanie6v/viiversion#internal-engineering-tools)
 
-<!-- case-library-navigation:end -->
+## In development / R&D
 
-## Selected client solutions
+- **Mini App Factory:** a reusable AI-assisted software production system, with independent specialist agents, versioned builds and browser QA.
+- **VPN platform:** secure network connectivity; architecture and design in progress.
+- **Digital avatars & virtual consultants:** interactive multimedia assistants and consultation modules for businesses.
+- **VIIVERSION Brain / Mark:** persistent business knowledge, decisions and tasks for AI assistants.
+- **AI video editing:** semantic footage analysis and structured editing workflows.
 
-- **[AutoWorld Georgia](https://github.com/mirozdanie6v/autoworld)** — Commercial automotive sales application: Telegram, vehicle catalog and cloud backend. [Open application](https://awgcars.ru/).
-- **[MAX TOUR](https://github.com/mirozdanie6v/MAX-TOUR)** — Full-stack travel sales and operations demo. [Open application](https://max-tour.viiversion.com/).
-- **[UNIQ Smart Rent](https://github.com/mirozdanie6v/uniq-smart-rent)** — Rental catalog, pricing and role-based workflows. [Open demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/).
-- **[The Cloud](https://thecloud.viiversion.com/)** — Restaurant table-reservation prototype.
-- **[LUME](https://lume.viiversion.com/)** — Multilingual restaurant guest app: menu, reservations and concierge prototype.
-- **[Love Travel](https://lovetravel.viiversion.com/)** — Travel catalog and booking integration demo.
-- **[AVE Dental](https://ave-dental-miniapp.vercel.app/)** · **[PET NIKA](https://pet-nika.viiversion.com/)** · **[TRUE SURF](https://truesurf-app.viiversion.com/)** · **[G-Beauty](https://gbeauty-vien-trieu-prototype.mirozdanie6v.workers.dev/)** — Industry-specific interactive prototypes.
+[Development cases and current status](https://github.com/mirozdanie6v/viiversion#in-development--rd)
 
-## Proprietary software & engineering tools
+## Client applications & industry demos
 
-- **[Universal Proposal Orchestrator / Proposal Studio](https://viiversion.com/proposal-studio/)** — Agent-plugin package for business research, solution architecture, commercial proposals, independent reviews and PDF delivery.
-- **[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** — Scenario engine, Playwright capture, semantic editing, FFmpeg and REST/MCP. [Real product recordings](https://github.com/mirozdanie6v/viiversion/tree/main/docs/assets/demos).
-- **[Mini App Factory](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)** — Proprietary contract-driven AI engineering platform: persistent multi-agent orchestration, isolated specialists, reusable capabilities, exact-commit previews, browser QA and controlled release. G0–G9 documented complete; production release under development.
-- **VIIVERSION AI Engineer** — Verified WordPress engineering agent, under development.
-- **Event Video Human Editor** — Local semantic video-analysis prototype.
-- **[Clinic Framework](https://github.com/mirozdanie6v/clinic_template)** — Reusable client configuration and data-source adapters.
+Our client software and interactive prototypes span automotive sales, travel, rental, hospitality and healthcare. [All application cases, demos and code](https://github.com/mirozdanie6v/viiversion#selected-work).
 
-**[Explore our full engineering portfolio and case studies](https://github.com/mirozdanie6v/viiversion/blob/main/docs/portfolio-cases.md)**
+## Engineering evidence
 
-Commercial projects, prototypes and products under development are labeled separately. Live integrations, payments and authorization depend on project scope. Private product source remains private.
+[Architecture and verification](https://github.com/mirozdanie6v/viiversion#engineering-standards--technical-evidence) · [Engineering handbook](https://github.com/mirozdanie6v/viiversion/blob/main/docs/engineering-handbook.md) · [Security](https://github.com/mirozdanie6v/viiversion/blob/main/SECURITY.md)
 
-## Technical focus
-
-**Product:** TypeScript, React, Next.js, web applications and Telegram Mini Apps.
-
-**Systems:** Node.js, Python, REST APIs, webhooks, SQL, Oracle, PL/SQL and ETL.
-
-**Delivery:** Cloudflare Workers, Yandex Cloud, GitHub Actions and Playwright.
-
-**AI:** Tool-enabled agents, OpenAI APIs, MCP and workflow orchestration.
-
-We define acceptance criteria and data boundaries, document interfaces and architectural decisions, and verify builds and representative user journeys. Live workflow badges report the latest workflow result; a public demo is not a production-readiness certification.
-
-[Engineering Handbook](https://github.com/mirozdanie6v/viiversion/blob/main/docs/engineering-handbook.md) · [Architecture decisions](https://github.com/mirozdanie6v/viiversion/blob/main/docs/architecture-decision-template.md) · [Security reporting](https://github.com/mirozdanie6v/viiversion/blob/main/SECURITY.md)
+Working systems, controlled tests and development prototypes are distinguished in each case. Private customer and proprietary implementation details remain private.
 
 ## Founders
 
@@ -86,6 +69,4 @@ Product and system logic, AI automation, customer and operational workflows.
 </td>
 </tr></table>
 
-For product development, integrations, technical audits or AI automation: **[info@viiversion.com](mailto:info@viiversion.com)**.
-
-Public repositories are available for technical inspection. Reuse rights depend on the applicable license and rights-holder permission.
+**Have a system to build or an operational problem to solve?** [info@viiversion.com](mailto:info@viiversion.com)
