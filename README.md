@@ -6,6 +6,8 @@ We are Dmitrii Vladimirov and Olga Nogtich, two engineers building specialized s
 
 [Website](https://viiversion.com/) · [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) · [Contact](mailto:info@viiversion.com)
 
+<a id="featured-products"></a>
+
 ## Flagship Engineering Products
 
 ### 1. Dot Development System — Upgrade Dot into a Development & Automation Workspace
@@ -46,6 +48,8 @@ Additional customer-service prototypes for hospitality, healthcare, travel and o
 
 ## Commercial Products — Available for Licensing
 
+Acquire a reusable product rather than paying to develop every component from scratch. Licenses are available for internal or client projects under the terms of each offer, and we can adapt the product to your own workflows, brand and authorized integrations.
+
 | Product | Purpose | Listing |
 | --- | --- | --- |
 | **Dot Development System** | AI-assisted development workflow and recovery toolkit | [$10 — product](https://viiversion.com/en/dot-development-system/) |
@@ -72,21 +76,26 @@ We use specialized AI tools for our own engineering, sales and media work. Propo
 | **AI web engineering assistant** | Coordinates interface design, implementation and quality checks. |
 | **Automated video demonstrations** | Captures real browser interaction and produces product walkthroughs. |
 
-We can build similar specialized assistants for your workflows, documents, data and software. [Internal engineering tools and prototypes](https://github.com/mirozdanie6v/viiversion#internal-engineering-tools)
+**Give your team the same kind of purpose-built tools.** We design assistants around your own documents, software, data and operating rules, so they can produce work your team can actually verify and use. [Internal engineering tools and prototypes](https://github.com/mirozdanie6v/viiversion#internal-engineering-tools)
 
-## In development / R&D
+<a id="in-development--rd"></a>
 
-- **Mini App Factory:** a reusable AI-assisted software production system, with independent specialist agents, versioned builds and browser QA.
-- **VPN platform:** secure network connectivity; architecture and design in progress.
-- **Digital avatars & virtual consultants:** interactive multimedia assistants and consultation modules for businesses.
-- **VIIVERSION Brain / Mark:** persistent business knowledge, decisions and tasks for AI assistants.
-- **AI video editing:** semantic footage analysis and structured editing workflows.
+## Research & Development — What We're Building
+
+- **Mini App Factory:** an engineering platform designed to turn structured requirements into inspectable software releases. Independent specialists coordinate implementation, versioned builds and browser QA. [Architecture and development status](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md).
+- **Digital avatars & virtual consultants:** speech-driven digital presenters and interactive assistants designed for consultation, customer information and presentations. Multimedia and industry-interface prototypes exist; quality and live integrations are under evaluation.
+- **VPN platform:** network connectivity and operational tooling designed around a commercial VPN architecture. The architecture baseline is documented; an isolated proof of concept is the next gate.
+- **VIIVERSION Brain / Mark:** persistent organizational knowledge and task state, designed to help AI assistants use company decisions, priorities and open work across sessions.
+- **AI video editing:** a semantic footage-analysis system designed to identify relevant scenes, organize media and help editors assemble a story without manually searching every clip. Research prototype.
+- **VIIVERSION AI Engineer:** controlled automation of WordPress changes with structured action plans, verification and rollback. Under development.
 
 [Development cases and current status](https://github.com/mirozdanie6v/viiversion#in-development--rd)
 
 ## Custom Engineering & Integrations
 
-We develop custom software for operational requirements: infrastructure monitoring and IT request workflows, specialized business systems, AI assistants for documents and customer service, and integrations with CRM, ERP, booking platforms and external APIs. Our reusable modules can be adapted to a client's processes and data.
+Have a recurring business or technical problem that off-the-shelf software does not solve? We can license or adapt an existing product, build a focused integration, or engineer a custom system around the way your team works. Our expertise includes infrastructure monitoring and IT request workflows, specialized operational software, AI assistants for documents and customers, and CRM, ERP, booking and API integrations.
+
+**Bring us the workflow, not a finished specification.** We can map the requirement, agree a bounded first version and deliver a working, testable result.
 
 [Discuss your project](mailto:info@viiversion.com) · [View engineering portfolio](https://github.com/mirozdanie6v/viiversion)
 
