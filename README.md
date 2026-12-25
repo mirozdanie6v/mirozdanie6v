@@ -82,12 +82,13 @@ We use specialized AI tools for our own engineering, sales and media work. Propo
 
 ## Research & Development — What We're Building
 
-- **Mini App Factory:** an engineering platform designed to turn structured requirements into inspectable software releases. Independent specialists coordinate implementation, versioned builds and browser QA. [Architecture and development status](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md).
-- **Digital avatars & virtual consultants:** speech-driven digital presenters and interactive assistants designed for consultation, customer information and presentations. Multimedia and industry-interface prototypes exist; quality and live integrations are under evaluation.
-- **VPN platform:** network connectivity and operational tooling designed around a commercial VPN architecture. The architecture baseline is documented; an isolated proof of concept is the next gate.
-- **VIIVERSION Brain / Mark:** persistent organizational knowledge and task state, designed to help AI assistants use company decisions, priorities and open work across sessions.
-- **AI video editing:** a semantic footage-analysis system designed to identify relevant scenes, organize media and help editors assemble a story without manually searching every clip. Research prototype.
-- **VIIVERSION AI Engineer:** controlled automation of WordPress changes with structured action plans, verification and rollback. Under development.
+- **Mini App Factory — automated software production platform.** A business submits its requirements; the platform coordinates independent AI engineering specialists, builds client-specific source code in GitHub, creates an application preview and checks it in a browser. The development pipeline through preview QA is documented; controlled publication is in development. [Architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md).
+- **MARK / VIIVERSION Brain — AI company management system.** Designed to inspect a company's current state, identify problems, prioritize decisions, assign work, check outcomes and learn from the results. Its persistent runtime is intended to continue the management cycle across sessions instead of restarting from a blank conversation. In development.
+- **Event Video Human Editor — an AI editor that understands an event.** A local multimodal system designed to reconstruct a story from raw footage, speech, people and actions; identify the meaningful moments and prepare a professional edit plan for Premiere/After Effects. Semantic analysis is a research prototype; the complete editing pipeline is in development.
+- **Digital Human — speech-driven digital presenters.** Research into generating synthetic presenter video and avatar appearances from speech and visual assets for multilingual product communication, training and consultation. Multimedia prototypes exist; visual acceptance remains under evaluation.
+- **Virtual consultants — industry-specific AI customer assistance.** Designed to use a business's service information, understand a request and hand the context to staff. Hospitality and travel interface prototypes are available; live model integrations require verification.
+- **SEREGA VPN — commercial VPN platform.** A design for centrally managed network nodes, a control plane and connected client applications, with reliability and security testing planned. Architecture baseline documented; isolated prototype is the next gate.
+- **VIIVERSION AI Engineer — controlled website operations.** Turns a WordPress change request into a typed plan, snapshots the affected state, executes approved changes, verifies their result and supports undo. Under development.
 
 [Development cases and current status](https://github.com/mirozdanie6v/viiversion#in-development--rd)
 
