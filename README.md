@@ -6,14 +6,31 @@ We are Dmitrii Vladimirov and Olga Nogtich, two engineers building specialized s
 
 [Website](https://viiversion.com/) · [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) · [Contact](mailto:info@viiversion.com)
 
-## Working systems & products
+## Featured products
 
-| System | What it does | Evidence |
+### 1. Dot Development System — Upgrade Dot into a Development & Automation Workspace
+
+Install our toolkit and work on projects in Dot much like you do in Codex and advanced ChatGPT modes: write code, build websites, edit GitHub repositories, run tests and continue from verified changes. Dot retains its existing browser, image creation and other available tools, so you can also automate everyday tasks in the same chat. When Codex usage is interrupted, Dot can resume the project from the last verified checkpoint without starting over.
+
+**[Try the free demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing)** · [Watch the 15-second proof](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif) · [Full toolkit — $10 once](https://viiversion.com/en/dot-development-system/)
+
+No separate VIIVERSION subscription. Uses your own authorized tools and their available usage.
+
+### 2. AI Control Center for Windows Servers & UserGate
+
+A central system that lets an operator inspect Windows servers and network-security equipment from an AI chat. It dispatches authorized tasks to enrolled machines, tracks their execution and returns structured diagnostic results. **10/10** operations passed on a live client server.
+
+**[See the architecture and verified client case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md)** · Live read-only diagnostics verified; administrative features are in controlled testing.
+
+## Industry Solutions & Developed Modules
+
+| Solution | Implemented modules | Explore |
 | --- | --- | --- |
-| **Infrastructure monitoring & automated task dispatch** | Centralizes diagnostics for Windows servers and network security systems. Routes authorized tasks to enrolled machines and returns structured results. | **10/10** diagnostics passed on a live client server. [Architecture & case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md) |
-| **Dot Development System** | Preserves project state, task progress and verification when AI development sessions are interrupted. | [Free recovery demo & code](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge) · [Full product](https://viiversion.com/en/dot-development-system/) |
-| **Proposal Studio** | Automates business research, technical solution design, pricing analysis and preparation of commercial proposals. | [Product & workflow](https://viiversion.com/proposal-studio/) |
-| **Demo Studio** | Records real software workflows automatically and turns them into edited product demonstrations. | [Source code](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Recordings](https://github.com/mirozdanie6v/viiversion/tree/main/docs/assets/demos) |
+| **MAX TOUR** — tour operator system | AI-consultant demo for trip requirements and indicative quotes; tour booking, pricing, manager/admin/owner workflows, shared demo database. | [Try demo](https://max-tour.viiversion.com/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md) |
+| **AutoWorld Georgia** — automotive sales | Commercial customer application; automated Telegram-channel catalogue import and scheduled updates, normalized vehicles, customer enquiries, bot integration. | [Open product](https://awgcars.ru/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md) |
+| **UNIQ Smart Rent** — vehicle rental operations | Multilingual fleet catalogue, date and tariff calculation, booking requests, role-specific staff views and rental lifecycle. | [Try demo](https://uniq-smart-rent.mirozdanie6v.workers.dev/) · [Code & architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/uniq-smart-rent.md) |
+
+Additional customer-service prototypes for hospitality, healthcare, travel and other sectors: [case library](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md). The individual cases identify working modules, simulated workflows and production integration requirements.
 
 ## Integrations
 
@@ -22,6 +39,8 @@ We are Dmitrii Vladimirov and Olga Nogtich, two engineers building specialized s
 - **Enterprise data:** CRM/API integration, SQL and Oracle databases, ETL, telecom BSS and Revenue Assurance are our engineering disciplines.
 
 ## Tools we build for our own work
+
+**[Proposal Studio](https://viiversion.com/proposal-studio/)** — research, solution design, commercial proposals and document automation. **[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** — automatic recording and editing of real product workflows.
 
 | Internal tool | Practical purpose |
 | --- | --- |
@@ -41,10 +60,6 @@ We can build similar specialized assistants for your workflows, documents, data 
 - **AI video editing:** semantic footage analysis and structured editing workflows.
 
 [Development cases and current status](https://github.com/mirozdanie6v/viiversion#in-development--rd)
-
-## Client applications & industry demos
-
-Our client software and interactive prototypes span automotive sales, travel, rental, hospitality and healthcare. [All application cases, demos and code](https://github.com/mirozdanie6v/viiversion#selected-work).
 
 ## Engineering evidence
 
