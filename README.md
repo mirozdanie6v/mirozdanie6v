@@ -6,10 +6,10 @@ We are **Dmitrii Vladimirov and Olga Nogtich**, two engineers building specializ
 
 [Website](https://viiversion.com/) · [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) · [Discuss a project](mailto:info@viiversion.com?subject=Engineering%20project%20inquiry)
 
-**Open to engineering roles, remote projects and technical partnerships — together or separately.**
+**Open to remote roles and engineering projects — together or separately.**
 
-- **Dmitrii Vladimirov — Senior Integration / Systems Engineer.** Enterprise integrations, telecom BSS and Revenue Assurance, Oracle/SQL/PL/SQL, ETL, APIs and production troubleshooting. [LinkedIn](https://www.linkedin.com/in/dmitrii-vladimirov-198909328/) · [Discuss infrastructure or integration work](mailto:info@viiversion.com?subject=Dmitrii%20-%20engineering%20opportunity)
-- **Olga Nogtich — Product & AI Systems Architect.** AI workflows, multi-agent systems, platform architecture, product logic and human-facing systems. [Explore engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md) · [Discuss an AI engineering role or project](mailto:info@viiversion.com?subject=Olga%20-%20engineering%20opportunity)
+- **Dmitrii Vladimirov — Senior Integration Engineer.** Enterprise systems, telecom BSS/RA, SQL, APIs. [LinkedIn](https://www.linkedin.com/in/dmitrii-vladimirov-198909328/) · [Contact](mailto:info@viiversion.com?subject=Dmitrii%20-%20engineering%20opportunity)
+- **Olga Nogtich — Product & AI Systems Architect.** Multi-agent systems, automation and product architecture. [Engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md) · [Contact](mailto:info@viiversion.com?subject=Olga%20-%20engineering%20opportunity)
 
 ## Flagship engineering products
 
