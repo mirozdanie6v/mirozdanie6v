@@ -1,16 +1,21 @@
-[![VIIVERSION · Systems Engineering](https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/github-banner-compact.svg)](https://viiversion.com/)
+[![VIIVERSION · Systems Engineering](assets/github-banner.svg)](https://viiversion.com/)
 
 # VIIVERSION — Systems Engineering
 
 We are **Dmitrii Vladimirov and Olga Nogtich**, two engineers building specialized software for infrastructure, AI automation and enterprise integrations.
 
-[Website](https://viiversion.com/) · [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) · [Discuss a project](mailto:info@viiversion.com)
+[Website](https://viiversion.com/) · [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) · [Discuss a project](mailto:info@viiversion.com?subject=Engineering%20project%20inquiry)
+
+**Open to engineering roles, remote projects and technical partnerships — together or separately.**
+
+- **Dmitrii Vladimirov — Senior Integration / Systems Engineer.** Enterprise integrations, telecom BSS and Revenue Assurance, Oracle/SQL/PL/SQL, ETL, APIs and production troubleshooting. [LinkedIn](https://www.linkedin.com/in/dmitrii-vladimirov-198909328/) · [Discuss infrastructure or integration work](mailto:info@viiversion.com?subject=Dmitrii%20-%20engineering%20opportunity)
+- **Olga Nogtich — Product & AI Systems Architect.** AI workflows, multi-agent systems, platform architecture, product logic and human-facing systems. [Explore engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md) · [Discuss an AI engineering role or project](mailto:info@viiversion.com?subject=Olga%20-%20engineering%20opportunity)
 
 ## Flagship engineering products
 
 ### Dot Development System
 
-Use verified project checkpoints in GitHub to keep developing with Dot after an interrupted AI session. **14/14** internal regression checks passed; AI usage limits still apply.
+**Problem →** an interrupted coding session loses operational continuity. **System →** Git-backed checkpoints, task state and verification. **Evidence →** 14/14 internal commercial-package regression checks passed; the separate MIT demo now passes 6/6 reproducible offline checks ([public CI](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/actions/runs/52005017282)). [Verification protocol](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/TESTING.md). AI usage limits still apply.
 
 <a href="https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/demo.gif" width="460" alt="Actual 15-second DDS recovery demonstration"></a>
 
@@ -19,9 +24,9 @@ Use verified project checkpoints in GitHub to keep developing with Dot after an 
 
 ### Server Monitoring & IT Request Automation
 
-Routes authorized diagnostics to enrolled Windows servers and UserGate systems, tracks tasks and returns structured device results. **10/10** live read-only diagnostic operations passed; administrative acceptance remains in controlled testing.
+**Problem →** distributed infrastructure diagnostics and technical requests need reliable accountability. **System →** device-scoped gateway, task queue and structured results. **Evidence →** 10/10 live read-only diagnostic operations passed; administrative acceptance remains in controlled testing. [Synthetic MCP transport walkthrough](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-technical-demo.md) is separate from customer-device acceptance.
 
-<a href="https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/remote-mcp-evidence.svg" width="520" alt="Remote MCP Agent architecture and verified live diagnostic count"></a>
+<a href="https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md"><img src="assets/remote-mcp-evidence.svg" width="520" alt="Remote MCP Agent architecture and verified live diagnostic count"></a>
 
 [Architecture and live diagnostic evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md) · [Discuss infrastructure automation](mailto:info@viiversion.com?subject=Infrastructure%20automation)
 
@@ -33,9 +38,9 @@ Routes authorized diagnostics to enrolled Windows servers and UserGate systems, 
 <a href="https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/uniq-smart-rent.md"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion/main/docs/assets/demos/uniq-smart-rent.webp" width="240" alt="UNIQ Smart Rent recorded interface"></a>
 </p>
 
-- **[AutoWorld Georgia](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md)** — commercial automotive client system; Telegram catalogue sync, Node.js backend and cloud persistence.
-- **[MAX TOUR](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md)** — working tour operator demo: booking, pricing and operations.
-- **[UNIQ Smart Rent](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/uniq-smart-rent.md)** — working vehicle rental demo: tariff estimates and staff workflows.
+- **[AutoWorld Georgia](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/autoworld.md)** — commercial automotive client system; Telegram catalogue sync, Node.js backend and cloud persistence. [Successful scheduled catalogue sync, 26 Dec 2026](https://github.com/mirozdanie6v/autoworld/actions/runs/51975181610) · [Open live catalogue](https://awgcars.ru/).
+- **[MAX TOUR](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/max-tour.md)** — working tour operator demo: booking, pricing and operations. [Main CI: 25/25 tests and production dependency audit passed](https://github.com/mirozdanie6v/MAX-TOUR/actions/runs/52005021758); local D1 migration/seed and idempotency checked. Dev-tool advisories remain a separate maintenance item.
+- **[UNIQ Smart Rent](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/uniq-smart-rent.md)** — working vehicle rental demo: tariff estimates and staff workflows. [Main-branch CI passed](https://github.com/mirozdanie6v/uniq-smart-rent/actions/runs/52004179323), including 17 unit tests and browser E2E covering 8 viewport sizes, 5 languages and role workflows. This validates the checked build, not production uptime.
 
 [All industry solutions, including hospitality and healthcare](https://github.com/mirozdanie6v/viiversion#industry-solutions--developed-modules) · [Full case library](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)
 
@@ -55,7 +60,9 @@ Routes authorized diagnostics to enrolled Windows servers and UserGate systems, 
 
 ## Public engineering tools
 
-[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) — automated product video walkthroughs · [Clinic Application Framework](https://github.com/mirozdanie6v/clinic_template) — reusable configuration and data adapters.
+[Demo Studio](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) — scenario-driven Playwright capture and video walkthroughs; 103 existing tests passed during the November engineering review ([CI evidence](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio/actions/runs/46293016203), [review scope](https://github.com/mirozdanie6v/viiversion/blob/main/docs/github-portfolio-review.md)).
+
+[Clinic Application Framework](https://github.com/mirozdanie6v/clinic_template) — reusable configuration and data adapters.
 
 ## Built for our own workflows
 
