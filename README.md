@@ -19,6 +19,8 @@ We are **Dmitrii Vladimirov and Olga Nogtich**, two engineers building specializ
 
 **New guided web installer — developer early access.** [Open DDS](https://dds.viiversion.com/) to see the live availability of the **first 20 free developer licenses**. Connect GitHub, select an isolated private repository, and follow the guided setup. A verified owner pilot installed 38/38 files, preserved the main branch, completed a real first Dot task and resumed its recorded state without repeating it. Users connect GitHub in their own Dot separately.
 
+After the first 20 free licenses, the installer offers a $10 NakoPay checkout with payment-verified GitHub account activation. [Public GitHub App](https://github.com/apps/viiversion-dds-installer) · [English product landing](https://viiversion.com/en/dot-development-system/) · [Russian landing](https://viiversion.com/dot-development-system/).
+
 **Engineering evidence:** 14/14 internal commercial-package regression checks passed; the separate MIT recovery demonstration passes 6/6 reproducible offline checks ([public CI](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/actions/runs/52005017282)). [Verification protocol](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/TESTING.md).
 
 <a href="https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/demo.gif" width="460" alt="Actual 15-second DDS recovery demonstration"></a>
