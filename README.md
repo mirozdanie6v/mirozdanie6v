@@ -30,6 +30,42 @@ We are **Dmitrii Vladimirov and Olga Nogtich**, two engineers building specializ
 
 [Architecture and live diagnostic evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md) · [Discuss infrastructure automation](mailto:info@viiversion.com?subject=Infrastructure%20automation)
 
+## Advanced engineering modules
+
+Four reusable technical components from our own AI and application engineering systems.
+
+### AI Workflow Orchestration & Verified Release Engine
+
+**From Mini App Factory.** Persistent, contract-driven multi-agent orchestration: durable run state, isolated specialist execution, validated handoffs, idempotent retries, approval gates, Git-based source lineage and immutable browser QA.
+
+**Stack:** Cloudflare Durable Objects, Workflows, Workers AI, D1, R2, GitHub, MCP.
+
+[Architecture and engineering case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/mini-app-factory.md)
+
+### Multimodal Video Understanding Engine
+
+**From Event Video Human Editor.** A local semantic video-analysis module that combines vision-language models, face clustering and transcripts to identify scenes, participant roles and narrative structure, producing structured evidence for editorial decisions.
+
+**Stack:** Ollama VLM, OpenCV, multimodal analysis. Internal controlled validation covered 20 scene groups and 18/18 human-approved reference samples.
+
+[Engineering case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/event-video-human-editor.md)
+
+### Verified AI Change Engine
+
+**From VIIVERSION AI Engineer.** A deterministic change-control module for AI-managed WordPress operations: typed plans, version and hash preconditions, risk policies, per-site coordination, verification of results and reversible changes.
+
+**Stack:** TypeScript, Cloudflare Durable Objects, canonical JSON hashing and API integrations.
+
+[Engineering case](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/ai-engineer.md)
+
+### Hybrid Browser Capture & Rendering Pipeline
+
+**From VIIVERSION Demo Studio.** Scenario-driven browser execution, semantic timelines, hybrid capture, checkpointed rendering and video generation through REST and MCP interfaces.
+
+**Stack:** TypeScript, Playwright, FFmpeg, REST, MCP. 103 tests passed in the November engineering review.
+
+[Public source code](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio) · [Architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/demo-studio.md) · [CI evidence](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio/actions/runs/46293016203)
+
 ## Selected industry solutions
 
 <p>
