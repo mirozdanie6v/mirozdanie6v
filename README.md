@@ -15,12 +15,16 @@ We are **Dmitrii Vladimirov and Olga Nogtich**, two engineers building specializ
 
 ### Dot Development System
 
-**Problem →** an interrupted coding session loses operational continuity. **System →** Git-backed checkpoints, task state and verification. **Evidence →** 14/14 internal commercial-package regression checks passed; the separate MIT demo now passes 6/6 reproducible offline checks ([public CI](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/actions/runs/52005017282)). [Verification protocol](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/TESTING.md). AI usage limits still apply.
+**Our own development system for ChatGPT Dot.** DDS combines project orchestration, verified GitHub execution, code development, browser workflows and media tasks in one project workflow. We use it to progress multiple projects in parallel, including when Codex is unavailable.
+
+**New guided web installer — developer early access.** [Open DDS](https://dds.viiversion.com/) to see the live availability of the **first 20 free developer licenses**. Connect GitHub, select an isolated private repository, and follow the guided setup. A verified owner pilot installed 38/38 files, preserved the main branch, completed a real first Dot task and resumed its recorded state without repeating it. Users connect GitHub in their own Dot separately.
+
+**Engineering evidence:** 14/14 internal commercial-package regression checks passed; the separate MIT recovery demonstration passes 6/6 reproducible offline checks ([public CI](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/actions/runs/52005017282)). [Verification protocol](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/TESTING.md).
 
 <a href="https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/blob/main/demo.gif"><img src="https://raw.githubusercontent.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/main/demo.gif" width="460" alt="Actual 15-second DDS recovery demonstration"></a>
 
 [Try the free recovery demo](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge#try-without-installing) · [Product, architecture & evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/dot-development-system.md)  
-**[20 full tester licenses — apply free](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1)** · **[Get the full toolkit — $10 once](https://viiversion.com/en/dot-development-system/)**
+**[Open guided installer · 20 free developer licenses](https://dds.viiversion.com/)** · **[Early-access details](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/issues/1)** · **[Get the full toolkit — $10 once](https://viiversion.com/en/dot-development-system/)**
 
 ### Server Monitoring & IT Request Automation
 
