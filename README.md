@@ -9,7 +9,7 @@ We are **Dmitrii Vladimirov and Olga Nogtich**, two engineers building specializ
 **Open to remote roles and engineering projects — together or separately.**
 
 - **Dmitrii Vladimirov — Senior Integration Engineer.** Enterprise systems, telecom BSS/RA, SQL, APIs. [LinkedIn](https://www.linkedin.com/in/dmitrii-vladimirov-198909328/) · [Contact](mailto:info@viiversion.com?subject=Dmitrii%20-%20engineering%20opportunity)
-- **Olga Nogtich — Product & AI Systems Architect.** Multi-agent systems, automation and product architecture. [Engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md) · [Contact](mailto:info@viiversion.com?subject=Olga%20-%20engineering%20opportunity)
+- **Olga Nogtich — Product & AI Systems Architect.** Multi-agent systems, automation and product architecture. [LinkedIn](https://www.linkedin.com/in/olga-nogtich-64a92b113/) · [Engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md) · [Contact](mailto:info@viiversion.com?subject=Olga%20-%20engineering%20opportunity)
 
 ## Flagship engineering products
 
