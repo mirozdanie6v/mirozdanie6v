@@ -2,16 +2,42 @@
 
 # VIIVERSION — Systems Engineering
 
-We are **Dmitrii Vladimirov and Olga Nogtich**, two engineers building specialized software for infrastructure, AI automation and enterprise integrations.
+We are **Dmitrii Vladimirov and Olga Nogtich**, co-founders and engineers at VIIVERSION. We build AI-powered software, agent infrastructure and enterprise integrations, with an emphasis on reliable execution and verifiable results.
 
 [Website](https://viiversion.com/) · [Engineering portfolio](https://github.com/mirozdanie6v/viiversion) · [Discuss a project](mailto:info@viiversion.com?subject=Engineering%20project%20inquiry)
 
 **Open to remote roles and engineering projects — together or separately.**
 
-- **Dmitrii Vladimirov — Senior Integration Engineer.** Enterprise systems, telecom BSS/RA, SQL, APIs. [LinkedIn](https://www.linkedin.com/in/dmitrii-vladimirov-198909328/) · [Contact](mailto:info@viiversion.com?subject=Dmitrii%20-%20engineering%20opportunity)
-- **Olga Nogtich — Product & AI Systems Architect.** Multi-agent systems, automation and product architecture. [LinkedIn](https://www.linkedin.com/in/olga-nogtich-64a92b113/) · [Engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md) · [Contact](mailto:info@viiversion.com?subject=Olga%20-%20engineering%20opportunity)
+- **Dmitrii Vladimirov — Senior Integration Engineer.** Telecom BSS/Revenue Assurance, enterprise integrations, SQL and APIs, infrastructure and production support. [LinkedIn](https://www.linkedin.com/in/dmitrii-vladimirov-198909328/) · [Contact](mailto:info@viiversion.com?subject=Dmitrii%20-%20engineering%20opportunity)
+- **Olga Nogtich — Product & AI Systems Architect.** Software development, applied AI, agent infrastructure, multi-agent workflows and product architecture. [LinkedIn](https://www.linkedin.com/in/olga-nogtich-64a92b113/) · [Engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md) · [Contact](mailto:info@viiversion.com?subject=Olga%20-%20engineering%20opportunity)
 
-## Flagship engineering products
+## Selected engineering work
+
+Three projects to start with. We present joint VIIVERSION work here; the founder profiles above describe our respective engineering disciplines.
+
+### 1. Dot Development System (DDS) — AI developer infrastructure
+
+Our own development system for ChatGPT Dot: parallel project workflows, Git-backed project state, verified execution and recovery. An internal owner pilot installed and independently read back 38/38 files, completed a real first Dot task and resumed without repeating it.
+
+**[Guided installer](https://dds.viiversion.com/)** · **[Public MIT demo & code](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge)** · **[Architecture & acceptance evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/dot-development-system.md)** · [Public recovery CI](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/actions/runs/52005017282) (6/6 offline checks in the published review).
+
+### 2. Remote MCP Agent — server and network operations
+
+A device-scoped MCP gateway, bounded task queue and structured responses from enrolled Windows servers and UserGate. A live client environment returned 10/10 read-only diagnostic results on 22 Dec 2026; administrative acceptance is a separate stage.
+
+**[Technical walkthrough](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-technical-demo.md)** (synthetic transport) · **[System architecture & live evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/remote-mcp-agent.md)** · [Public case](https://viiversion.com/en/cases/server-monitoring/). Client implementation and raw logs remain private.
+
+### 3. Demo Studio — browser automation and media engineering
+
+A TypeScript, Playwright and FFmpeg toolkit that turns browser scenarios into semantic timelines and recorded walkthroughs, exposed through REST and MCP. Typecheck and tests passed in the published November 2026 review (103 existing tests).
+
+**[Public source & setup](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio)** · **[Recorded outputs & reproducible scenarios](https://github.com/mirozdanie6v/viiversion/blob/main/docs/assets/demos/README.md)** · **[Architecture](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/demo-studio.md)** · [CI evidence](https://github.com/mirozdanie6v/VIIVERSION_Demo_Studio/actions/runs/46293016203).
+
+[Explore all engineering cases](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/README.md)
+
+---
+
+## Flagship product details
 
 ### Dot Development System
 
