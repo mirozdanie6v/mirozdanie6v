@@ -17,6 +17,8 @@ Three projects to start with. We present joint VIIVERSION work here; the founder
 
 ### 1. Dot Development System (DDS) — AI developer infrastructure
 
+**[Engineering Evidence Report](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/dds-evidence/README.md):** Used in real engineering work, including the Remote MCP client project. An anonymized audit verified 35/36 successful Dot CI reports and 1,122/1,124 successful repeated test executions; the report separates failures and native CI, documents five DDS/protocol-trace repositories, and includes a read-only verifier.
+
 Our own development system for ChatGPT Dot: parallel project workflows, Git-backed project state, verified execution and recovery. An internal owner pilot installed and independently read back 38/38 files, completed a real first Dot task and resumed without repeating it.
 
 **[Guided installer](https://dds.viiversion.com/)** · **[Public MIT demo & code](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge)** · **[Architecture & acceptance evidence](https://github.com/mirozdanie6v/viiversion/blob/main/docs/cases/dot-development-system.md)** · [Public recovery CI](https://github.com/mirozdanie6v/viiversion-ai-coding-recovery-challenge/actions/runs/52005017282) (6/6 offline checks in the published review).
